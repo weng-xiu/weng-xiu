@@ -14,12 +14,6 @@
 
 ---
 
-## 🧑‍💻 关于我
-
-- 🚩 编程爱好者 · 书法爱好者 · 星际爱好者
-- 💻 物联网工程专业，现居广州，从事软件开发
-- 🍚 爱好：编程 · 做饭干饭 · 书法 · 网上冲浪 · 看小说
-- 🤝 交友观：平等 · 尊重 · 相互 · 学习 · 鼓励 · 乐观 · 向上
 
 ## 🛠️ 技术栈
 
@@ -62,11 +56,3 @@
   <a href="https://gitee.com/wengxiulin-weng"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7-HMC%E5%BC%80%E6%BA%90-7AA2F7?style=flat-square" alt="微信公众号"></a>
   <a href="https://space.bilibili.com/439928981"><img src="https://img.shields.io/badge/BiliBili-HMCKY-7AA2F7?style=flat-square" alt="BiliBili"></a>
 </p>
-
-## 📮 联系我（联系请注明来意哦）
-
-<p align="center">📧 <strong>邮箱</strong>：<a href="mailto:wengxiulin2001@163.com">wengxiulin2001@163.com</a>　🐧 <strong>QQ</strong>：2304658432</p>
-
----
-
-> 💬 想互链的小伙伴，欢迎到[留言板](https://www.yuque.com/forms/share/88fc53ba-723d-41b6-98ad-9e384479f65b)留言加入友链～
