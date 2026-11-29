@@ -7,10 +7,6 @@
   <!-- 访客计数 -->
   <img src="https://komarev.com/ghpvc/?username=weng-xiu&label=Visitors&color=7aa2f7&style=flat-square" alt="visitor">
 </div>
-
-
-## 🛠️ 技术栈
-
 <!-- 徽章与仓库语言数据对齐：Java/HTML/Vue/JS/CSS 有公开数据支撑，Python 经 Jupyter Notebook（22.5%）佐证；C/C++ 无数据支撑暂撤 -->
 <p align="center">
   <img src="https://img.shields.io/badge/-Java-de6b6b?style=flat-square&logo=java&logoColor=white" alt="Java">
@@ -20,9 +16,6 @@
   <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3" alt="CSS3">
   <img src="https://img.shields.io/badge/-JavaScript-orange?style=flat-square&logo=javascript" alt="JavaScript">
 </p>
-
-## 📊 GitHub 数据
-
 <!-- 数据卡片统一 Tokyo Night 主题；统计卡全宽主卡，语言卡与打卡卡按百分比并排，三卡外边沿严格对齐 -->
 <div align="center">
   <img width="100%" src="https://github-readme-stats.vercel.app/api?username=weng-xiu&hide_title=true&hide_border=true&show_icons=true&line_height=21&rank_icon=github&theme=tokyonight" alt="GitHub Stats">
@@ -37,9 +30,6 @@
   
   <!--<img width="58%" src="https://streak-stats.demolab.com/?user=weng-xiu&hide_border=true&theme=tokyonight" alt="GitHub Streak">-->
 </div>
-
-## 🔗 社交主页
-
 <!-- 徽章色与 Tokyo Night 主题强调蓝 #7AA2F7 对齐 -->
 <p align="center">
   <a href="https://github.com/weng-xiu"><img src="https://img.shields.io/badge/Github-wengxiu-7AA2F7?style=flat-square" alt="Github"></a>
