@@ -35,7 +35,7 @@
 
   </div>
   
-  <img width="58%" src="https://streak-stats.demolab.com/?user=weng-xiu&hide_border=true&theme=tokyonight" alt="GitHub Streak">
+  <!--<img width="58%" src="https://streak-stats.demolab.com/?user=weng-xiu&hide_border=true&theme=tokyonight" alt="GitHub Streak">-->
 </div>
 
 ## 🔗 社交主页
